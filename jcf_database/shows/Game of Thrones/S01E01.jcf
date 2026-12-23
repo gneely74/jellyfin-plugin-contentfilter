@@ -1,72 +1,306 @@
 WEBVTT JCF
 
 NOTE
-TITLE Game of Thrones S01E01
+TITLE Game of Thrones - S01E01 - Winter Is Coming
 YEAR 2011
-SOURCE Reddit r/naath & r/gameofthrones (inverted safe ranges)
+SOURCE colab-g4-qwen3-vl-32b-fp8+nudenet+whisper
 
-00:30:30.000 --> 00:31:15.000
+00:02:20.000 --> 00:03:20.000
+description: A person in a snowy forest shows a terrified expression while a large, monstrous figure looms in the background, suggest
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:05:30.000 --> 00:05:50.000
+description: A person in dark clothing is kneeling in the snow, holding a severed head covered in blood and snow, while another figur
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:06:10.000 --> 00:06:20.000
+description: A character encounters a monstrous, undead figure with glowing blue eyes and blood around its mouth in a snowy forest, s
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:07:00.000 --> 00:07:10.000
+description: A person lies dead in the snow with a visible neck wound and blood, while another figure in a dark cloak appears distres
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:11:00.000 --> 00:11:10.000
+description: A young woman is shown aiming a bow and arrow, then striking a man with it, causing him to fall, while others react with
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:13:10.000 --> 00:13:50.000
+description: A character is shown being executed by beheading with a sword, followed by a close-up of the severed head and a wide sho
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:15:10.000 --> 00:16:40.000
+description: A dead stag with bloodied mouth lies on the ground, and a group of armored figures on horseback cross a stone bridge in 
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:15:40.000 --> 00:15:50.000
+description: A group of armored figures in a dark forest, some carrying swords, appear to be advancing cautiously, suggesting a tense
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:17:30.000 --> 00:17:50.000
+description: A group of characters in a dark forest encounter a dead, bloodied wolf, with one character holding a live wolf pup, sugg
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:18:40.000 --> 00:18:50.000
+description: The clip shows a dimly lit chapel with multiple bodies lying on tables, one with a grotesque, wide-eyed, decaying face, 
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:20:00.000 --> 00:20:10.000
+description: A character is shown lying lifeless on a table in a dimly lit room with candles, suggesting a corpse, while another char
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:22:49.000 --> 00:22:52.000
+description: Explicit nudity (FEMALE_BREAST_EXPOSED)
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:31:30.000 --> 00:31:55.000
+00:23:40.000 --> 00:23:50.000
+description: A character is shown lying motionless on the ground, appearing injured or dead, while others observe, suggesting a recen
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:25:40.000 --> 00:25:50.000
+description: A graphic scene depicts armored soldiers in combat with a large, monstrous creature, involving intense physical struggle
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:29:12.410 --> 00:29:12.950
+description: Spoken: "damn"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:29:20.000 --> 00:29:30.000
+description: A man kneels before another man holding a sword in a dimly lit stone corridor, suggesting a threatening or confrontation
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:29:34.950 --> 00:29:35.670
+description: Spoken: "Damn"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:29:41.390 --> 00:29:41.930
+description: Spoken: "damn"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:30:10.000 --> 00:30:20.000
+description: A woman is shown topless in a bedroom setting with a man lying in bed, indicating partial nudity.
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:30:20.000 --> 00:30:30.000
+description: A man and woman are shown in a close, intimate embrace on a bed, with the woman partially undressed, indicating physical
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:30:40.000 --> 00:30:50.000
+description: A woman is partially nude while lying with a man in bed, showing exposed shoulders and chest, with intimate physical con
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:32:00.000 --> 00:32:10.000
+description: A woman is shown from behind with her back and buttocks partially exposed, while another woman holds a cloth, suggesting
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:32:40.000 --> 00:32:50.000
+description: A man adjusts a woman's dress in a private setting, with close physical contact and intimate gestures, suggesting a roma
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:32:50.000 --> 00:33:00.000
+description: A character with long white hair is shown from behind, nude from the waist up, while another character in dark clothing 
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:32:10.000 --> 00:32:25.000
+00:33:20.000 --> 00:33:40.000
+description: A character with long white hair is shown from behind with their upper back and shoulders exposed, indicating partial nu
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:33:47.000 --> 00:33:52.000
+description: Explicit nudity (FEMALE_GENITALIA_EXPOSED)
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:34:20.000 --> 00:35:40.000
+00:35:20.000 --> 00:35:30.000
+description: A shirtless man engages in a sword fight with another figure in a courtyard, with onlookers present, indicating moderate
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:35:57.000 --> 00:36:00.000
+description: Explicit nudity (FEMALE_BREAST_EXPOSED)
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:39:10.000 --> 00:39:20.000
+00:38:40.000 --> 00:38:50.000
+description: A character on horseback rides through a dimly lit courtyard, followed by a scene where two individuals engage in a phys
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:39:09.790 --> 00:39:10.350
+description: Spoken: "bastard"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:39:15.010 --> 00:39:15.690
+description: Spoken: "bastard"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:40:30.450 --> 00:40:31.190
+description: Spoken: "bastard,"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:40:39.910 --> 00:40:40.810
+description: Spoken: "bastard,"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:40:51.270 --> 00:40:52.750
+description: Spoken: "bastard."
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:40:55.170 --> 00:40:56.130
+description: Spoken: "bastard."
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:41:08.650 --> 00:41:09.150
+description: Spoken: "hell"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:41:09.970 --> 00:41:10.630
+description: Spoken: "bastard"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:41:14.310 --> 00:41:15.010
+description: Spoken: "bastards"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:45:00.000 --> 00:45:30.000
+description: A man and woman are lying in bed together, partially undressed, in a close and intimate embrace with the woman resting h
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:47:50.000 --> 00:48:00.000
+description: A large group of people in a desert camp engage in chaotic combat, with figures fighting, falling, and lying motionless 
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:48:00.000 --> 00:48:10.000
+description: A woman with white hair is shown in a revealing top with exposed shoulders and chest, standing among others in a coastal
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:48:20.000 --> 00:48:40.000
+description: A close-up shows a pile of severed, bloodied heads, indicating graphic violence and gore.
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:48:51.510 --> 00:48:52.190
+description: Spoken: "piss"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:49:00.000 --> 00:49:40.000
+description: The clip depicts a chaotic fight scene with multiple combatants engaged in hand-to-hand combat and sword fighting in an 
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:51:37.000 --> 00:51:57.000
+description: Explicit nudity (FEMALE_BREAST_EXPOSED)
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:50:50.000 --> 00:51:00.000
+00:51:40.000 --> 00:51:50.000
+description: Multiple individuals are shown from behind in a crowded scene, with several women wearing minimal clothing and exposed b
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:52:20.000 --> 00:52:30.000
+description: A woman with long blonde hair is shown in a revealing, strapless dress with exposed shoulders and cleavage, standing nea
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:51:15.000 --> 00:51:40.000
-category: SexAndNudity.FullNudity
+00:53:20.000 --> 00:53:30.000
+description: A man is shirtless and standing close to a woman in a revealing dress on a rocky beach at sunset, with partial nudity vi
+category: SexAndNudity.PartialNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:52:10.000 --> 00:52:15.000
-category: SexAndNudity.FullNudity
+00:54:10.000 --> 00:54:20.000
+description: A man and woman are shown in a close embrace with the man's hands on her shoulders and chest, suggesting physical intima
+category: SexAndNudity.PhysicalIntimacy
 channel: video
 action: skip
-description: Objectionable scene
 
-00:54:10.000 --> 00:54:30.000
-category: SexAndNudity.FullNudity
+00:56:30.000 --> 00:56:40.000
+description: A man and woman are shown in a close embrace with the man kissing the woman's neck, who appears distressed and shocked, 
+category: SexAndNudity.PhysicalIntimacy
 channel: video
 action: skip
-description: Objectionable scene
-
-00:56:55.000 --> 00:57:20.000
-category: SexAndNudity.FullNudity
-channel: video
-action: skip
-description: Objectionable scene
-
-00:59:25.000 --> 00:59:50.000
-category: SexAndNudity.FullNudity
-channel: video
-action: skip
-description: Objectionable scene
