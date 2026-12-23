@@ -8,6 +8,14 @@
     "owner": "gneely74",
     "versions": [
       {
+        "version": "1.0.66.0",
+        "changelog": "Update Game of Thrones Season 1 (S01E02-S01E10) JCF sidecars with Colab G4 GPU-aligned cues (Qwen3-VL-32B-FP8 + NudeNet + Whisper).",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/gneely74/jellyfin-plugin-contentfilter/releases/download/v1.0.66/Jellyfin.Plugin.ContentFilter_1.0.66.0.zip",
+        "checksum": "38edeef7412922bfbfdabdee6bb88e41",
+        "timestamp": "2026-12-23T00:00:00Z"
+      },
+      {
         "version": "1.0.65.0",
         "changelog": "Add Colab GPU multi-stage video scanner (Whisper + NudeNet + Qwen3-VL-32B-FP8) in tools/colab_scanner/ and update Game of Thrones S01E01 JCF with GPU-aligned nudity, violence, and profanity cues.",
         "targetAbi": "10.11.0.0",

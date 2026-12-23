@@ -1,0 +1,372 @@
+WEBVTT JCF
+
+NOTE
+TITLE Game of Thrones - S01E08 - The Pointy End
+YEAR 2011
+SOURCE colab-g4-qwen3-vl-32b-fp8+nudenet+whisper
+
+00:00:40.000 --> 00:00:50.000
+description: Stained glass depicts a violent scene with a figure being attacked and impaled by a spear, showing graphic injury and bl
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:01:20.000 --> 00:01:50.000
+description: Stained glass depicts a knight battling a monstrous, fiery dragon with sharp teeth and claws, indicating graphic violenc
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:02:10.000 --> 00:02:20.000
+description: The stained glass sequence depicts a king removing his crown, followed by a violent scene with a lion attacking a dragon
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:03:40.000 --> 00:04:10.000
+description: A warrior in armor is shown in a dark room, drawing a large sword while another armored figure appears behind a red curt
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:04:30.000 --> 00:04:50.000
+description: The clip depicts a graphic sword fight between armored knights, with one character being struck in a violent combat scen
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:06:00.000 --> 00:06:10.000
+description: The frames depict a dark, medieval setting with a crowned, monstrous figure and a severed arm hanging from a stone wall,
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:06:40.000 --> 00:07:10.000
+description: A woman in a revealing medieval-style dress with exposed breasts is shown in close-up, holding a bouquet, while a man ob
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:08:00.000 --> 00:08:10.000
+description: A heavily armored warrior with antlered helmet stands amidst a desolate landscape with bloodied, dismembered corpses and
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:09:00.000 --> 00:09:50.000
+description: The frames depict a medieval battle scene with soldiers engaged in combat, including sword fights and a chaotic battlefi
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:09:27.350 --> 00:09:28.530
+description: Spoken: "bloody,"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:12:50.000 --> 00:13:20.000
+description: Two characters engage in a sword fight in a courtyard, with one character appearing to be injured or falling after a str
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:13:00.000 --> 00:13:03.000
+description: Explicit nudity (MALE_GENITALIA_EXPOSED)
+category: SexAndNudity.FullNudity
+channel: video
+action: skip
+
+00:13:00.000 --> 00:13:30.000
+description: The clip depicts a violent medieval scene with armored figures engaging in lethal sword combat, including a character be
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:14:10.000 --> 00:14:20.000
+description: A woman appears distressed in a dimly lit corridor as figures with weapons approach, followed by a scene of a man being 
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:15:30.610 --> 00:15:31.770
+description: Spoken: "bastard."
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:15:40.000 --> 00:15:50.000
+description: A tense confrontation unfolds in a courtyard with multiple armed individuals, including a man with a sword facing off ag
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:15:50.000 --> 00:16:20.000
+description: The clip depicts a violent sword fight between armored characters in a courtyard, with aggressive combat, swinging blade
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:16:03.250 --> 00:16:09.550
+description: Spoken: "Bloody"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:16:08.850 --> 00:16:09.550
+description: Spoken: "Bloody"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:16:20.000 --> 00:16:30.000
+description: A man in armor confronts another man with a sword, leading to a physical struggle and a strike that produces smoke, indi
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:16:40.000 --> 00:16:50.000
+description: The clip depicts a graphic sword fight in a courtyard with multiple combatants, including a masked warrior, and shows bo
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:17:30.000 --> 00:18:10.000
+description: The video clip shows a barn interior with a young woman holding a stick, followed by exterior shots revealing multiple b
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:18:40.000 --> 00:18:50.000
+description: A person is shown lying injured on the ground in a dark stone chamber, with another figure leaning over them, suggesting
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:21:10.000 --> 00:22:00.000
+description: A group of people in dark cloaks gather around a body on a stretcher in a snowy courtyard, with visible wounds and blood
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:22:20.000 --> 00:22:30.000
+description: The clip shows a snowy courtyard with multiple figures in dark cloaks surrounding a body on the ground, suggesting a vio
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:30:27.090 --> 00:30:27.670
+description: Spoken: "shit"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:30:50.000 --> 00:31:20.000
+description: A skeletal corpse hangs from a makeshift wooden structure in a dark forest, while a man lies unconscious nearby and anot
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:32:40.850 --> 00:32:41.630
+description: Spoken: "shit"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:32:41.150 --> 00:32:41.650
+description: Spoken: "shit"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:32:50.000 --> 00:33:00.000
+description: A character is shown being attacked and stabbed in a forest setting, with another character holding a sword and a severe
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:33:45.250 --> 00:33:46.250
+description: Spoken: "bastard,"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:33:46.930 --> 00:33:47.870
+description: Spoken: "bastard."
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:34:00.000 --> 00:34:10.000
+description: A man lies injured or dying with visible wounds, while another character looms over him in a dark, tense setting, indica
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:34:08.750 --> 00:34:09.750
+description: Spoken: "bastard."
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:34:08.750 --> 00:34:09.730
+description: Spoken: "bastard."
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:36:20.000 --> 00:37:50.000
+description: A character is shown being violently attacked and restrained in a dark, confined space, with signs of struggle and physi
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:37:10.000 --> 00:37:20.000
+description: The clip depicts a group of shirtless men engaged in a violent battle with bows and arrows, attacking a stone structure,
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:38:10.000 --> 00:39:00.000
+description: The video clip shows a war-torn village with multiple bodies lying on the ground, some appearing to be dead or severely 
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:39:40.000 --> 00:39:50.000
+description: The scene depicts a group of shirtless warriors in a rustic setting, with one seated figure surrounded by multiple sever
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:40:30.000 --> 00:40:40.000
+description: The clip shows a man with blood on his face, a severed ram's head, and a group of warriors in a tense, violent setting, 
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:40:50.000 --> 00:41:00.000
+description: Two shirtless warriors face off in a tense standoff with swords drawn, surrounded by a crowd in a medieval setting, indi
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:41:20.000 --> 00:42:20.000
+description: The clip shows shirtless men in a violent confrontation with visible blood and aggressive physical combat, indicating gr
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:41:30.000 --> 00:41:40.000
+description: A shirtless man leads a group in a tense, aggressive stance with weapons, followed by a fight scene involving physical c
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:42:40.000 --> 00:42:50.000
+description: A shirtless man with blood on his face is shown in a tense scene with a group of women, followed by a frame where a man 
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:43:00.000 --> 00:43:10.000
+description: A shirtless man with blood on his chest stands protectively behind a woman, with a large horned creature in the backgrou
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:43:10.000 --> 00:43:20.000
+description: A shirtless, bloodied warrior with a large ram-headed creature stands over a bound figure, surrounded by armed men and a
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:43:30.000 --> 00:43:40.000
+description: Men in medieval attire are seated at a long feast table, drinking from tankards and goblets in a dimly lit hall, indicat
+category: SubstanceUse.Alcohol
+channel: video
+action: skip
+
+00:43:41.970 --> 00:43:42.550
+description: Spoken: "bloody"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:44:19.030 --> 00:44:19.790
+description: Spoken: "pisses"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:44:30.000 --> 00:44:40.000
+description: A man is shown being violently attacked and stabbed at a feast table, with visible blood and a weapon embedded in his bo
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:44:45.830 --> 00:44:46.130
+description: Spoken: "bloody"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:45:10.000 --> 00:45:20.000
+description: The frames depict a dark, dimly lit scene with a fire in the background, a small dog, and a close-up of a dead animal wi
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:48:20.000 --> 00:48:30.000
+description: A character is shown with blood on their back, and a rock face displays a face-like carving with blood dripping from its
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:48:50.000 --> 00:49:00.000
+description: A man is shown shirtless with a towel draped over his shoulders, exposing his chest and abdomen in a forest setting, wit
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:51:55.890 --> 00:51:56.410
+description: Spoken: "bloody"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:52:05.000 --> 00:52:08.000
+description: Explicit nudity (FEMALE_BREAST_EXPOSED)
+category: SexAndNudity.FullNudity
+channel: video
+action: skip
+
+00:52:10.000 --> 00:52:30.000
+description: A couple shares an intimate embrace and tender moment, with close physical contact and affectionate expressions, consist
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:55:00.000 --> 00:55:10.000
+description: A group of warriors in dark, fur-lined armor stands before a battlefield with a large formation of red-clad soldiers, so
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:59:20.000 --> 00:59:30.000
+description: A character is being forcibly restrained and dragged by soldiers in a tense, dimly lit outdoor scene, suggesting a captu
+category: Violence.Moderate
+channel: video
+action: skip
+
+01:00:53.430 --> 01:00:53.990
+description: Spoken: "shit"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+01:04:20.000 --> 01:05:00.000
+description: A man in armor is shown being violently attacked and dismembered, with a severed limb visible, indicating graphic violen
+category: Violence.Graphic
+channel: video
+action: skip

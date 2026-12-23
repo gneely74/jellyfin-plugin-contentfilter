@@ -1,18 +1,276 @@
 WEBVTT JCF
 
 NOTE
-TITLE Game of Thrones S01E03
+TITLE Game of Thrones - S01E03 - Lord Snow
 YEAR 2011
-SOURCE Reddit r/naath & r/gameofthrones (inverted safe ranges)
+SOURCE colab-g4-qwen3-vl-32b-fp8+nudenet+whisper
 
-00:19:40.000 --> 00:20:00.000
+00:00:50.000 --> 00:02:00.000
+description: The image depicts a figure nailed to a tree-like structure with arms outstretched, showing signs of severe injury and bl
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:02:30.000 --> 00:04:20.000
+description: The video clip shows a large, skeletal ship with a skull figurehead sailing through rough seas, accompanied by smaller s
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:04:00.000 --> 00:04:10.000
+description: The clip depicts a graphic scene with partial female nudity and a central figure performing a ritualistic act over a bod
+category: SexAndNudity.Graphic
+channel: video
+action: skip
+
+00:04:00.000 --> 00:04:10.000
+description: The clip depicts a graphic scene with partial female nudity and a central figure performing a ritualistic act over a bod
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:04:50.000 --> 00:05:00.000
+description: A tree trunk reveals a grotesque, skull-like face with glowing red eyes and blood dripping from its mouth, indicating gr
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:08:17.330 --> 00:08:18.070
+description: Spoken: "shits"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:13:00.000 --> 00:13:10.000
+description: A close-up shows a small, fresh wound on a person's arm with a stick being used to probe or treat it, indicating graphic
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:13:10.000 --> 00:13:20.000
+description: A character tends to a minor wound on another's arm, showing a small cut with slight bleeding, consistent with mild medi
+category: Violence.Mild
+channel: video
+action: skip
+
+00:15:50.000 --> 00:16:00.000
+description: A young woman reacts in shock as another woman draws a knife at a dining table, with a man entering the scene, indicatin
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:16:50.000 --> 00:17:00.000
+description: A character draws a sword in a tense indoor setting, indicating a moderate level of violence.
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:20:20.000 --> 00:20:30.000
+description: A woman draws a sword and points it at a man standing in a doorway, indicating a tense confrontation in a dimly lit room
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:24:20.000 --> 00:24:30.000
+description: A woman in revealing attire is seen in a dimly lit room with a man, suggesting an implied sexual context in what appears
+category: SexAndNudity.ImpliedSex
+channel: video
+action: skip
+
+00:24:30.000 --> 00:24:40.000
+description: A woman is seen from behind with her back and buttocks exposed in a dimly lit room, while other characters observe, indi
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:25:40.000 --> 00:25:50.000
+description: A man holds a knife threateningly toward a woman in a dimly lit room, indicating a tense and potentially violent confron
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:26:44.690 --> 00:26:45.570
+description: Spoken: "bastard"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:26:50.000 --> 00:27:20.000
+description: A violent sword fight occurs in a snowy courtyard, resulting in a character being struck down and lying motionless on th
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:27:00.000 --> 00:27:10.000
+description: A man is shown being struck in the face with a weapon in a snowy, medieval setting, with onlookers observing from a wood
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:27:50.000 --> 00:28:00.000
+description: A character is being executed by beheading, with a sword drawn and positioned at the neck, showing a graphic violent act
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:29:00.000 --> 00:29:20.000
+description: A man is shown choking another man in a physical confrontation, with visible struggle and distress, in a medieval-style 
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:29:27.150 --> 00:29:28.030
+description: Spoken: "bastard!"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:29:27.150 --> 00:29:28.070
+description: Spoken: "bastard."
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:29:40.000 --> 00:30:20.000
+description: A man with blood on his face is shown in close combat, stabbing another person with a blade in a dark, violent struggle.
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:30:21.000 --> 00:30:24.000
+description: Explicit nudity (BUTTOCKS_EXPOSED)
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:50:50.000 --> 00:51:40.000
+00:30:40.000 --> 00:30:50.000
+description: A character is shown with blood on his face and mouth, indicating severe injury, while another character looks on in a d
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:32:28.170 --> 00:32:28.810
+description: Spoken: "fucks"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:32:40.000 --> 00:32:50.000
+description: A man embraces a woman from behind in a dimly lit room, holding her closely as she looks down, indicating physical intim
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:32:54.310 --> 00:32:54.930
+description: Spoken: "bloody"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:35:51.290 --> 00:35:51.610
+description: Spoken: "shit"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:36:30.000 --> 00:36:40.000
+description: A man pours a drink from a golden pitcher into a glass in a dimly lit medieval-style room, with other characters seated 
+category: SubstanceUse.Alcohol
+channel: video
+action: skip
+
+00:36:30.050 --> 00:36:30.810
+description: Spoken: "piss"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:37:49.330 --> 00:37:50.010
+description: Spoken: "shits"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:40:40.000 --> 00:40:50.000
+description: A woman with long white hair is shown in a jungle setting wearing a revealing outfit that exposes her midriff and sides,
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:41:10.000 --> 00:41:20.000
+description: A woman with long white hair is shown in a close, physical interaction where a hand is placed around her neck, suggestin
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:41:20.000 --> 00:41:30.000
+description: A character is shown beheaded with a severed head lying on the ground, indicating graphic violence.
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:41:21.000 --> 00:41:24.000
+description: Explicit nudity (BUTTOCKS_EXPOSED)
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
+
+00:46:30.000 --> 00:47:00.000
+description: A man in dark medieval attire is seen drinking from a large mug in a dimly lit room, indicating alcohol consumption.
+category: SubstanceUse.Alcohol
+channel: video
+action: skip
+
+00:49:30.000 --> 00:49:40.000
+description: A character is seen drinking from a large mug in a dimly lit setting, indicating alcohol consumption.
+category: SubstanceUse.Alcohol
+channel: video
+action: skip
+
+00:49:50.000 --> 00:50:00.000
+description: A woman with long white hair is being attended to by another woman, with her upper body partially exposed in a revealing
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:50:00.000 --> 00:50:10.000
+description: A woman with dark hair is touching the face and chest of a blonde woman in a dimly lit, candle-lit room, indicating phys
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:50:30.000 --> 00:50:50.000
+description: A man brandishes a sword toward another man in a tense confrontation, with the sword being drawn and held threateningly 
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:51:40.000 --> 00:52:00.000
+description: A woman is shown in a revealing, textured top with exposed shoulders and cleavage, consistent with partial nudity in a m
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:52:30.000 --> 00:52:40.000
+description: The clip shows a violent sword fight in a courtyard with multiple combatants engaging in lethal combat, including a char
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:56:30.000 --> 00:56:40.000
+description: A character is shown holding a dagger to another's hand in a tense, dimly lit scene, indicating a threat or confrontatio
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:58:00.000 --> 00:59:00.000
+description: Two characters engage in a sword fight in a courtyard, with one character lunging and the other defending, indicating mo
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:58:40.000 --> 00:59:10.000
+description: A violent sword fight occurs in a dimly lit hall, culminating in a character being struck down, with a man in armor obse
+category: Violence.Graphic
+channel: video
+action: skip

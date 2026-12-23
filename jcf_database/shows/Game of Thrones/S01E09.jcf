@@ -1,24 +1,330 @@
 WEBVTT JCF
 
 NOTE
-TITLE Game of Thrones S01E09
+TITLE Game of Thrones - S01E09 - Baelor
 YEAR 2011
-SOURCE Reddit r/naath & r/gameofthrones (inverted safe ranges)
+SOURCE colab-g4-qwen3-vl-32b-fp8+nudenet+whisper
 
-00:26:00.000 --> 00:26:10.000
+00:00:52.610 --> 00:00:53.230
+description: Spoken: "Bloody"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:01:30.000 --> 00:01:50.000
+description: A large eagle descends upon a golden serpent amidst clouds, with the final frame showing a chaotic battle scene involvin
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:02:04.990 --> 00:02:05.530
+description: Spoken: "Bloody"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:07:20.000 --> 00:07:30.000
+description: A man with long hair and a beard sits against a tree, holding a dark bottle and drinking from it, indicating alcohol con
+category: SubstanceUse.Alcohol
+channel: video
+action: skip
+
+00:09:32.950 --> 00:09:33.630
+description: Spoken: "bastard"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:12:52.450 --> 00:12:53.590
+description: Spoken: "bastard."
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:14:23.710 --> 00:14:24.510
+description: Spoken: "pissed"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:15:40.000 --> 00:15:50.000
+description: The clip shows a close-up of an older man in a tense conversation, followed by a shot of a wooden gallows in a snowy cou
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:16:54.730 --> 00:16:55.410
+description: Spoken: "Bloody"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:17:20.000 --> 00:17:30.000
+description: A man is seated while a woman in dark attire holds a crossbow pointed at him, indicating a threatening confrontation in 
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:24:02.450 --> 00:24:03.270
+description: Spoken: "bastard,"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:26:10.000 --> 00:26:30.000
+description: A man lies dead on the ground with visible blood near his neck, and a woman kneels beside him, indicating a recent viole
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:26:30.000 --> 00:26:50.000
+description: A warrior lies injured on the ground while a woman kneels beside him, with armed men on horseback observing, indicating 
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:26:50.000 --> 00:27:20.000
+description: A man lies injured on the ground with visible wounds, surrounded by warriors on horseback, while a woman kneels beside h
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:27:50.000 --> 00:28:00.000
+description: Characters are shown at a feast table with wine goblets, one being poured and consumed, indicating alcohol use in a soci
+category: SubstanceUse.Alcohol
+channel: video
+action: skip
+
+00:28:50.000 --> 00:29:00.000
+description: Characters are seated at a feast table, drinking from goblets, with one man actively sipping wine, indicating casual alc
+category: SubstanceUse.Alcohol
+channel: video
+action: skip
+
+00:30:40.000 --> 00:31:10.000
+description: A woman is shown with her hand near her chest, revealing part of her breast, in a dimly lit medieval setting with candle
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:31:10.000 --> 00:31:20.000
+description: A man lies dying with visible wounds and blood, while others gather around in a desert camp, indicating graphic violence
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:31:40.000 --> 00:31:50.000
+description: A woman with white hair is shown in a dimly lit room with a man lying shirtless on a bed, suggesting a sexual context wi
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:31:50.000 --> 00:32:00.000
+description: A character performs a ritualistic act involving a bloodied, severed limb with visible gore, while another character obs
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:32:00.000 --> 00:32:10.000
+description: A woman with white hair is shown in a dimly lit tent, attending to a partially nude man lying on a bed, with visible gen
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:26:40.000 --> 00:27:10.000
+00:32:20.000 --> 00:32:30.000
+description: A woman with white hair tends to a shirtless, bloodied man lying on a bed in a candlelit room, indicating graphic violen
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:32:20.000 --> 00:32:30.000
+description: A woman with white hair tends to a shirtless, bloodied man lying on a bed in a candlelit room, indicating graphic violen
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:32:30.000 --> 00:32:40.000
+description: A woman with long white hair is shown in a dimly lit tent with a man standing nearby; she is partially nude, with her lo
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:33:10.000 --> 00:33:13.000
+description: Explicit nudity (FEMALE_BREAST_EXPOSED)
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:42:30.000 --> 00:42:40.000
+00:33:20.000 --> 00:33:40.000
+description: A shirtless man with visible bloodied wounds on his chest and face is shown in a dimly lit, rustic setting, indicating s
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:33:50.000 --> 00:34:00.000
+description: A shirtless man with a visible stitched wound on his chest is shown in a dimly lit setting, indicating a moderate level 
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:35:10.000 --> 00:35:20.000
+description: A woman in a revealing top is seated in the background, exposing her midriff and upper chest, while another woman in the
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
+
+00:36:20.000 --> 00:36:50.000
+description: A man lies motionless with visible facial injuries and blood, while a woman looks down at him, indicating a graphic depi
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:37:10.000 --> 00:38:50.000
+description: A woman with visible blood on her face is surrounded by a group of people in a camp, suggesting recent violence or injur
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:37:40.000 --> 00:37:50.000
+description: A man emerges from a tent and is attacked with a weapon, leading to a violent confrontation in a camp setting with onloo
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:38:10.000 --> 00:38:20.000
+description: A armored warrior confronts and physically restrains a child in a village setting, with other villagers observing, indic
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:39:09.050 --> 00:39:09.730
+description: Spoken: "Damn"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:39:10.000 --> 00:39:20.000
+description: Three individuals are seen in a dimly lit room, drinking from goblets, with one woman smiling and sipping wine, indicati
+category: SubstanceUse.Alcohol
+channel: video
+action: skip
+
+00:39:40.000 --> 00:41:30.000
+description: Three individuals are seated in a dimly lit room, with one man drinking from a goblet and offering it to another, indica
+category: SubstanceUse.Alcohol
+channel: video
+action: skip
+
+00:40:10.000 --> 00:40:20.000
+description: A man and woman are seated closely together in a dimly lit room with a man holding a goblet, suggesting an intimate or s
+category: SexAndNudity.ImpliedSex
+channel: video
+action: skip
+
+00:41:32.630 --> 00:41:33.230
+description: Spoken: "shit"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:42:00.000 --> 00:42:10.000
+description: A young man drinks from a goblet while conversing with a woman in a dimly lit room, suggesting alcohol consumption in a 
+category: SubstanceUse.Alcohol
+channel: video
+action: skip
+
+00:42:40.000 --> 00:42:50.000
+description: A man is shown lying on a bed in a dimly lit room while another man stands over him, with physical contact suggesting an
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:42:50.000 --> 00:43:00.000
+description: A character is lying on a bed with visible wounds, while others stand around in a dimly lit room, suggesting a scene of 
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:44:06.090 --> 00:44:06.530
+description: Spoken: "hell"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:46:10.000 --> 00:46:20.000
+description: A couple is shown in a close, intimate embrace on a bed, with partial nudity visible, including exposed shoulders and ch
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:46:20.000 --> 00:46:30.000
+description: A man in armor observes a couple in bed, with the woman partially nude and the man shirtless, suggesting an intimate or 
+category: SexAndNudity.FullNudity
+channel: video
+action: skip
+
+00:46:50.000 --> 00:47:00.000
+description: A warrior in armor emerges from a tent into a chaotic battlefield with smoke, flags, and soldiers engaged in combat, sug
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:47:40.000 --> 00:49:10.000
+description: The clip depicts a chaotic medieval battle scene with soldiers engaged in intense sword fighting, visible blood, and gra
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:48:28.130 --> 00:48:28.630
+description: Spoken: "shit"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:50:30.000 --> 00:51:40.000
+description: A character lies injured on the ground with visible blood and wounds, while armored figures confront each other in a ten
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:52:59.990 --> 00:53:00.430
+description: Spoken: "piss"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:53:05.670 --> 00:53:06.450
+description: Spoken: "piss"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:54:20.000 --> 00:54:50.000
+description: A man in armor is surrounded by a crowd in a tense confrontation, with physical altercations and raised fists indicating
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:54:50.000 --> 00:55:00.000
+description: The clip depicts a public execution with a man being beheaded by a soldier in armor, surrounded by onlookers, including 
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:55:50.000 --> 00:56:00.000
+description: A woman is shown in distress, bound and being led by a man with a sword, suggesting an imminent threat or violent confro
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:57:40.000 --> 00:58:40.000
+description: A man is being publicly executed by being pushed off a stone structure while a crowd watches, indicating graphic violenc
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:57:50.000 --> 00:58:00.000
+description: A woman is shown in distress with a man's bare back and buttocks visible behind her, suggesting a scene involving partia
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip

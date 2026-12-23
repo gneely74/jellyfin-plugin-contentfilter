@@ -1,0 +1,204 @@
+WEBVTT JCF
+
+NOTE
+TITLE Game of Thrones - S01E04 - Cripples, Bastards and Broken Things
+YEAR 2011
+SOURCE colab-g4-qwen3-vl-32b-fp8+nudenet+whisper
+
+00:01:20.000 --> 00:01:40.000
+description: The frames depict a forest scene with multiple severed heads and dismembered bodies, indicating graphic violence and gor
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:02:30.000 --> 00:03:00.000
+description: The image depicts a group of hooded figures surrounding a central figure on a wooden structure, with visible signs of se
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:05:40.000 --> 00:05:50.000
+description: The frames depict shirtless men being forced into a cart by armored figures in a medieval setting, suggesting captivity 
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:13:25.730 --> 00:13:26.510
+description: Spoken: "bastards,"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:16:00.000 --> 00:16:40.000
+description: A man is violently struck and falls to the ground, showing signs of severe injury and distress in a medieval setting.
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:16:28.950 --> 00:16:29.530
+description: Spoken: "bloody"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:16:41.830 --> 00:16:42.730
+description: Spoken: "bastard's"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:16:58.470 --> 00:16:59.450
+description: Spoken: "bastard."
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:17:00.000 --> 00:17:20.000
+description: The clip shows characters in armor in a medieval setting, with one frame depicting a physical altercation involving a sw
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:17:30.000 --> 00:17:40.000
+description: The scene depicts a snowy, medieval setting with multiple characters in armor, one kneeling over a bloodied body, sugges
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:17:33.830 --> 00:17:34.350
+description: Spoken: "Piss"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:18:25.290 --> 00:18:25.850
+description: Spoken: "bloody"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:19:22.550 --> 00:19:23.070
+description: Spoken: "shit"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:23:20.000 --> 00:23:30.000
+description: A man in medieval attire sits at a table and drinks from a golden goblet, indicating alcohol consumption in a formal set
+category: SubstanceUse.Alcohol
+channel: video
+action: skip
+
+00:34:50.000 --> 00:35:00.000
+description: The scene depicts a brothel-like environment with partially nude women in the background, indicating partial nudity in a
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:36:02.810 --> 00:36:03.450
+description: Spoken: "bastard"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:39:50.000 --> 00:40:00.000
+description: A character is shown being physically attacked and grabbed by another in a tense confrontation, indicating moderate viol
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:40:00.000 --> 00:40:10.000
+description: The clip depicts a violent confrontation with multiple armed men engaged in a sword fight, showing aggressive combat and
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:42:09.190 --> 00:42:09.830
+description: Spoken: "bastard"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:42:47.910 --> 00:42:48.670
+description: Spoken: "bastard"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:43:10.000 --> 00:43:50.000
+description: A woman with long blonde hair is shown in a dimly lit, rustic interior wearing a revealing top that exposes her midriff 
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:44:00.000 --> 00:44:10.000
+description: A character with long white hair is shown in distress, lying on the ground with visible wounds and blood, suggesting a v
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:45:46.230 --> 00:45:47.130
+description: Spoken: "piss,"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:47:20.000 --> 00:47:30.000
+description: A female character is shown from the front with exposed midriff and partial upper body nudity in a dimly lit, rustic int
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:48:20.000 --> 00:48:23.000
+description: Explicit nudity (MALE_GENITALIA_EXPOSED)
+category: SexAndNudity.FullNudity
+channel: video
+action: skip
+
+00:49:09.430 --> 00:49:10.130
+description: Spoken: "damn"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:49:11.150 --> 00:49:11.850
+description: Spoken: "piss"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:49:40.770 --> 00:49:41.410
+description: Spoken: "bloody"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:50:00.000 --> 00:50:10.000
+description: Medieval knights engage in a jousting match on horseback, wielding lances and shields, with one knight appearing to stri
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:50:10.000 --> 00:51:00.000
+description: The video depicts a jousting tournament with knights on horseback engaging in combat, culminating in a violent collision
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:52:00.000 --> 00:52:10.000
+description: A man in armor has visible blood and injuries on his face and neck, indicating severe physical trauma, consistent with g
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:55:20.000 --> 00:55:30.000
+description: A woman is shown with exposed breasts in a dimly lit room, surrounded by others in what appears to be a brothel or taver
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:57:10.000 --> 00:57:20.000
+description: A tense scene depicts a young boy surrounded by armed men in a dimly lit hall, with swords drawn and pointed at him, ind
+category: Violence.Graphic
+channel: video
+action: skip

@@ -1,42 +1,276 @@
 WEBVTT JCF
 
 NOTE
-TITLE Game of Thrones S01E10
+TITLE Game of Thrones - S01E10 - Fire and Blood
 YEAR 2011
-SOURCE Reddit r/naath & r/gameofthrones (inverted safe ranges)
+SOURCE colab-g4-qwen3-vl-32b-fp8+nudenet+whisper
 
-00:18:50.000 --> 00:19:00.000
+00:01:50.000 --> 00:02:30.000
+description: A close-up of a bloodied sword blade with blood dripping, indicating recent violent combat or injury.
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:02:40.000 --> 00:02:50.000
+description: A woman appears distressed and is being restrained or confronted by a man in a dimly lit, stone-walled room, suggesting 
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:02:50.000 --> 00:03:00.000
+description: A character is shown with a severe facial wound and blood, while another appears to be in distress, suggesting a violent
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:04:30.000 --> 00:04:40.000
+description: A dark, dimly lit scene shows a body lying on the ground with visible wounds and blood, illuminated by a torch, suggesti
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:06:40.000 --> 00:06:50.000
+description: A man in armor is shown in a violent confrontation, with close-ups of his distressed face and combat movements, indicati
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:09:30.000 --> 00:09:40.000
+description: A character is shown being beheaded with a sword in a dark, medieval setting, with the severed head visible and blood pr
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:10:20.000 --> 00:10:40.000
+description: The clip shows a man with a bloodied face and visible wounds, surrounded by armored figures in a dimly lit setting, sugg
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:11:10.000 --> 00:11:40.000
+description: The clip shows a severed head impaled on a pole, indicating graphic violence, with additional frames depicting character
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:12:10.000 --> 00:12:20.000
+description: A woman has blood on her lip, and the scene includes characters on a narrow bridge in a stone structure, suggesting a vi
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:14:10.000 --> 00:14:30.000
+description: A man raises a sword in a dark hall, then swings it toward seated figures, indicating a sudden violent attack during a f
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:16:10.000 --> 00:18:20.000
+description: A man is shown bloodied and injured, leaning against a stone wall, indicating severe physical harm consistent with graph
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:18:20.000 --> 00:18:43.000
+description: A woman is shown fully nude, sitting at a table in a dimly lit room with candles, engaging in a ritualistic or intimate 
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:35:05.000 --> 00:35:25.000
+00:18:30.000 --> 00:18:40.000
+description: A woman in a green dress observes another woman sitting at a table who is partially nude, with her back exposed and no v
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:20:20.000 --> 00:20:30.000
+description: Two characters in armor and formal attire are seated at a table, drinking from wine goblets in a dimly lit room, with on
+category: SubstanceUse.Alcohol
+channel: video
+action: skip
+
+00:22:20.000 --> 00:22:30.000
+description: A man in armor is shown in close physical contact with a woman in a dimly lit setting, with her hand on his chest and th
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:22:30.000 --> 00:22:40.000
+description: A woman with long white hair is shown in a revealing, ornate dress with exposed shoulders and chest, engaging in an inti
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:23:30.000 --> 00:23:40.000
+description: A woman with platinum blonde hair is shown in a low-cut, revealing garment exposing her chest, in a dimly lit, intimate 
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:23:50.000 --> 00:24:00.000
+description: A knight in armor is shown in close physical contact with a woman in a dimly lit tent, with intimate gestures and proxim
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:24:30.000 --> 00:24:40.000
+description: A man lies injured on the ground with visible wounds, while others gather around him in a desert setting, indicating sev
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:24:40.000 --> 00:24:50.000
+description: A woman with long white hair is shown in close physical contact with a man, touching his face and neck in an intimate ma
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:25:20.000 --> 00:25:30.000
+description: A man in armor with visible blood on his neck and face stands in a desert landscape, engaging in a tense interaction wit
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:27:40.000 --> 00:27:50.000
+description: A figure in dark clothing stands over a body on the ground in a snowy, dimly lit courtyard, with a sword visible, sugges
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:28:00.000 --> 00:28:10.000
+description: A woman in a dimly lit room wears a low-cut, sleeveless garment revealing part of her chest, consistent with partial nud
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:28:50.000 --> 00:29:00.000
+description: A woman in a low-cut medieval-style dress is shown in a dimly lit room with candles, revealing partial nudity due to the
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:30:11.490 --> 00:30:12.050
+description: Spoken: "hell"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:30:40.000 --> 00:30:50.000
+description: A character draws a sword in a dark setting, followed by a close-up of the blade and a tense confrontation with other ar
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:31:50.000 --> 00:32:00.000
+description: A woman gently touches a man's face in a dimly lit, intimate setting, suggesting physical closeness or affection.
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:33:00.000 --> 00:33:10.000
+description: A woman is shown grieving over a deceased person lying on a bed, with visible blood and wounds indicating a graphic viol
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:33:10.000 --> 00:33:20.000
+description: A woman with long white hair is shown in a dimly lit tent, lying on top of a man in a state of physical intimacy, with b
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:35:29.450 --> 00:35:30.530
+description: Spoken: "shits."
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:36:00.390 --> 00:36:00.850
+description: Spoken: "pissed"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:36:20.000 --> 00:36:40.000
+description: A female character is shown with exposed breasts under a loose garment in a desert-like setting, surrounded by other ind
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:36:30.000 --> 00:36:40.000
+description: A woman is shown with exposed breasts in a desert setting, while a young boy is later seen lying on the ground with a vi
+category: Violence.Moderate
+channel: video
+action: skip
+
+00:36:39.000 --> 00:36:55.000
+description: Explicit nudity (FEMALE_BREAST_EXPOSED)
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:35:35.000 --> 00:35:50.000
+00:38:00.000 --> 00:38:10.000
+description: A young boy draws a sword in a dusty, war-torn marketplace with visible bloodstains and casualties, indicating graphic v
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:40:54.930 --> 00:40:55.630
+description: Spoken: "bastard"
+category: Language.GeneralProfanity
+channel: audio
+action: mute
+
+00:42:30.000 --> 00:42:40.000
+description: A woman with braided blonde hair tenderly touches a man's face and neck in a close, intimate moment, with both character
+category: SexAndNudity.PhysicalIntimacy
+channel: video
+action: skip
+
+00:43:50.000 --> 00:44:00.000
+description: Daenerys Targaryen is shown in a revealing, strapless garment with exposed shoulders and upper chest, consistent with pa
+category: SexAndNudity.PartialNudity
+channel: video
+action: skip
+
+00:44:20.000 --> 00:44:40.000
+description: A fiery, circular explosion or magical effect erupts in a dark environment, followed by a bright plume of smoke or fire,
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:45:00.000 --> 00:45:20.000
+description: The video clip shows intense flames engulfing a structure at night, followed by a woman standing in front of the fire, s
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:45:40.000 --> 00:46:10.000
+description: The frames depict a violent scene with multiple figures lying on the ground, some appearing injured or dead, while a per
+category: Violence.Graphic
+channel: video
+action: skip
+
+00:46:10.000 --> 00:47:20.000
+description: A female character is shown fully nude and crouched on the ground in a desolate, smoky environment, with no sexual conte
 category: SexAndNudity.FullNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:50:15.000 --> 00:50:25.000
-category: SexAndNudity.FullNudity
+00:46:20.000 --> 00:46:30.000
+description: A female character is shown bare-chested with visible dirt and minor injuries, in a non-sexual, survival context, with a
+category: SexAndNudity.PartialNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:50:40.000 --> 00:51:05.000
-category: SexAndNudity.FullNudity
+00:47:00.000 --> 00:47:10.000
+description: A female character with silver hair and a small dragon on her shoulder is shown topless in a desolate landscape with mul
+category: SexAndNudity.PartialNudity
 channel: video
 action: skip
-description: Objectionable scene
 
-00:51:15.000 --> 00:51:25.000
-category: SexAndNudity.FullNudity
+00:47:00.000 --> 00:47:10.000
+description: A female character with silver hair and a small dragon on her shoulder is shown topless in a desolate landscape with mul
+category: Violence.Moderate
 channel: video
 action: skip
-description: Objectionable scene

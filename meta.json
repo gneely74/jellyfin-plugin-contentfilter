@@ -1,6 +1,6 @@
 {
   "category": "General",
-  "changelog": "Add Colab GPU multi-stage video scanner (Whisper + NudeNet + Qwen3-VL-32B-FP8) in tools/colab_scanner/ and update Game of Thrones S01E01 JCF with GPU-aligned nudity, violence, and profanity cues.",
+  "changelog": "Update Game of Thrones Season 1 (S01E02-S01E10) JCF sidecars with Colab G4 GPU-aligned cues (Qwen3-VL-32B-FP8 + NudeNet + Whisper).",
   "description": "A Jellyfin plugin that scans media files for objectionable content using a local Ollama LLM instance. Scan results are stored as JCF sidecar files. During playback, flagged segments can be automatically skipped or muted based on per-category preferences.",
   "guid": "a62b2473-77e1-45c1-8470-57fb95a85394",
   "imageUrl": "",
@@ -9,5 +9,5 @@
   "owner": "gneely74",
   "targetAbi": "10.11.0.0",
   "timestamp": "2026-12-23T00:00:00Z",
-  "version": "1.0.65.0"
+  "version": "1.0.66.0"
 }
